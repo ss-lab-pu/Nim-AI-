@@ -28,3 +28,8 @@ Tech Stack:
     3. user input into terminal, no fancy graphics 
     
     4. q-learning model as the AI
+
+Instructions: 
+    1. Download both files 
+    2. Install Python (if not already installed) 
+    3. Run nim_play.py and enjoy!

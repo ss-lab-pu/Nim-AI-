@@ -1,4 +1,4 @@
-from nim import train, play
+from nim_main import train, play
 
 numTrain = 0
 invalid = True
